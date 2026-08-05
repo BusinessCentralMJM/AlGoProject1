@@ -6,6 +6,6 @@ pageextension 55000 CustomerCardExt extends "Customer Card"
 {
     trigger OnOpenPage();
     begin
-        Message('App published: Hello world Card');
+        Message('App published: Hello world Card version 2.1.');
     end;
 }

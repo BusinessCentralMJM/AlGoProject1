@@ -6,6 +6,6 @@ pageextension 56000 CustomerListExt extends "Customer List"
 {
     trigger OnOpenPage();
     begin
-        Message('App published: Hello world List');
+        Message('App published: Hello world List version 2.1.');
     end;
 }
