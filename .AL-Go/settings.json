@@ -4,5 +4,6 @@
   "appFolders": [],
   "testFolders": [],
   "bcptTestFolders": [],
-  "repoVersion": "2.1"
+  "repoVersion": "2.1",
+  "excludeEnvironments": ["test_env", "Production"]
 }
