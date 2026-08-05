@@ -1,5 +1,17 @@
 {
     "version": "0.2.0",
     "configurations": [
+    {
+        "name": "BC Online Sandbox",
+        "request": "launch",
+        "type": "al",
+        "environmentType": "Sandbox",
+        "environmentName": "development_env",
+        "tenant": "3ee76c22-b204-46ac-b641-cbdd0c4d0b14",
+        "startupObjectId": 22,
+        "startupObjectType": "Page",
+        "breakOnError": "All",
+        "launchBrowser": true
+    }
     ]
 }
